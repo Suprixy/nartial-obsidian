@@ -12,7 +12,7 @@ The creator herself is weird and complicated to say. Doesn't want to open what i
 ---
 # - Basic Information
 - Full name: Suprixy Aualap
-- Pronouns: She/her (when the creator controls) It/its (when unactivate)
+- Pronouns: She/her
 - Gender: cis female
 - Age: ??
 - Height: ??
