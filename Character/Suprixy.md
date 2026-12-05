@@ -23,7 +23,7 @@ The creator herself is weird and complicated to say. Doesn't want to open what i
 - Most favorite food: fried rice
 - Least favorite food: vegetable
 - Fear:??
-- Music Playlist: [Spotify playlist](https://open.spotify.com/playlist/1VmB0uaQaC0BehYAW1qalx)
+- Music Playlist: [Spotify playlist](https://open.spotify.com/playlist/4b8BCycHtbnxyniav1puIY)
 - Voice claim: 
 ![[Suprixy_Voice.m4a]]
 
