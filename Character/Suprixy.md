@@ -34,6 +34,7 @@ who knows the character of the creator huh? I won't tell it :)
 
 ---
 #  - Images
+![[suprixy ch. design.jpg]]
 ![[Suprixy_PP.jpeg|385]] 
 
 ---
